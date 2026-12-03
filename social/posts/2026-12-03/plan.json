@@ -2,124 +2,130 @@
  "posts": [
   {
    "time": "14:00",
-   "id": "sinterklaas",
+   "id": "clubs",
    "cover": "covers/fixed/1600.png",
-   "text": "Nog geen cadeau voor pakjesavond? >>",
+   "text_y": 0.14,
+   "text": "Welke club zit er in jouw schoen? >>",
    "posters": [
-    "weghorst",
-    "bergkamp",
-    "tillman",
-    "van-basten",
-    "cruijff",
-    "gakpo"
+    "gimenez",
+    "brobbey",
+    "gakpo",
+    "cupwinners",
+    "fraulo",
+    "steijn"
    ],
-   "caption": "Sinterklaas weet het al 🎁 Nog op tijd voor pakjesavond: fraternitysport.eu #sinterklaas #pakjesavond #voetbalposter #voetbal #fyp",
-   "text_y": 0.14
+   "caption": "Feyenoord, Ajax, PSV, AZ, Utrecht of Twente? Comment het nummer van jouw club 👇 Nog op tijd voor pakjesavond 🎁 #sinterklaas #eredivisie #voetbalposter #voetbal #fyp"
   },
   {
    "time": "15:00",
-   "id": "oranje",
-   "cover": "covers/fixed/sneijder.png",
-   "text": "Oranje-momenten die je nooit vergeet >>",
+   "id": "stadions",
+   "cover": "room:m-kuip",
+   "text_y": 0.1,
+   "text": "Welk stadion hangt bij jou? >>",
    "posters": [
-    "van-basten",
-    "cruijff",
-    "bergkamp",
-    "kluivert-joegoslavie",
-    "robben",
-    "van-persie-spanje",
-    "weghorst"
+    "m-philips",
+    "m-arena",
+    "m-afas",
+    "m-grolsch",
+    "m-abe",
+    "m-euroborg",
+    "m-galgenwaard"
    ],
-   "caption": "Welk moment mist er nog? 🇳🇱 #oranje #nederlandselftal #voetbalposter #voetbal #fyp",
-   "text_y": 0.16
+   "caption": "Comment het nummer van jouw stadion 👇 Staat jouw club er niet tussen? Zeg het en wij maken hem 🏟️ #stadion #eredivisie #voetbalposter #groundhopping #fyp"
   },
   {
    "time": "16:00",
    "id": "bekerstunts",
    "cover": "covers/fixed/spakenburg.png",
-   "text": "Amateurs die de grote clubs pijn deden >>",
+   "text_y": 0.9,
+   "text": "Wat was de grootste bekerstunt? >>",
    "posters": [
     "spakenburg",
     "grotenbreg",
     "reimink",
-    "paixao"
+    "fernandez",
+    "sibon",
+    "deijl-gae"
    ],
-   "caption": "De mooiste bekerstunts op je muur 🏆 #knvbbeker #amateurvoetbal #spakenburg #voetbalposter #fyp",
-   "text_y": 0.9
+   "caption": "Spakenburg, Hercules, Excelsior '31, PEC, Heerenveen of Go Ahead? Stem met het nummer 👇 #knvbbeker #bekerstunt #amateurvoetbal #voetbalposter #fyp"
   },
   {
    "time": "17:00",
-   "id": "kamer",
-   "cover": "room:cruijff",
-   "text": "Welke kies jij voor je kamer >>",
+   "id": "kleine-clubs",
+   "cover": "room:omarsson",
+   "text_y": 0.1,
+   "text": "Deze clubs verdienen meer liefde >>",
    "posters": [
-    "kindvall",
-    "van-basten",
-    "kluivert-chelsea",
-    "van-persie-spanje"
+    "vandenbergh",
+    "meerveld",
+    "kramer",
+    "rottier",
+    "blokzijl",
+    "van-polen"
    ],
-   "caption": "1, 2, 3, 4 of 5? Laat het weten 👇 #voetbalposter #roominspo #retrofootball #voetbal #fyp",
-   "text_y": 0.1
+   "caption": "NAC, Willem II, RKC, ADO, Groningen en PEC ❤️ Tag een fan van jouw club 👇 #nacbreda #willemii #rkc #adodenhaag #voetbalposter #fyp"
   },
   {
    "time": "18:00",
-   "id": "opa",
-   "cover": "covers/fixed/weghorst-huiskamer.png",
-   "text": "Cadeau voor opa die alles nog weet >>",
+   "id": "oranje",
+   "cover": "covers/fixed/sneijder.png",
+   "text_y": 0.16,
+   "text": "Welk Oranje-moment kies jij? >>",
    "posters": [
-    "weghorst",
-    "kindvall",
-    "cruijff",
+    "bergkamp",
     "van-basten",
-    "bergkamp"
+    "cruijff",
+    "robben",
+    "van-persie-spanje",
+    "kluivert-joegoslavie"
    ],
-   "caption": "Opa vertelt het verhaal, de poster hangt aan de muur 🎄 fraternitysport.eu #kerstcadeau #opa #voetbalposter #voetbal #fyp",
-   "text_y": 0.92
+   "caption": "1 t/m 6, welke wint? 🇳🇱 Comment je nummer 👇 #oranje #nederlandselftal #voetbalposter #voetbal #fyp"
   },
   {
    "time": "19:00",
-   "id": "kerst",
-   "cover": "covers/fixed/1900.png",
-   "text": "Voetbalposters voor kerst >>",
+   "id": "klassieker",
+   "cover": "room:van-persie-ajax",
+   "text_y": 0.1,
+   "text": "Ajax of Feyenoord? Kies je kant >>",
    "posters": [
-    "weghorst",
-    "tillman",
-    "brobbey",
-    "meerveld",
-    "gakpo",
-    "reimink"
+    "antony",
+    "minteh",
+    "kluivert-milan",
+    "geertruida",
+    "legioen"
    ],
-   "caption": "Voor elke club een poster 🎁 fraternitysport.eu #kerstcadeau #voetbalposter #voetbal #football #fyp",
-   "text_y": 0.13
+   "caption": "Comment ❌ voor Ajax of 🔴⚪ voor Feyenoord 👇 Wie wint de comments? #klassieker #ajax #feyenoord #voetbalposter #fyp"
   },
   {
    "time": "20:00",
-   "id": "feyenoord",
+   "id": "kampioen",
    "cover": "covers/fixed/kindvall.png",
-   "text": "Voor de echte Feyenoorder onder de boom >>",
+   "text_y": 0.1,
+   "text": "Het mooiste moment van jouw club? >>",
    "posters": [
-    "kindvall",
-    "van-persie-ajax",
-    "paixao",
-    "cruijff"
+    "tillman-sparta",
+    "altidore",
+    "jpdejong",
+    "lammers",
+    "pepi"
    ],
-   "caption": "117' in San Siro ❤️🤍 Wie krijgt deze onder de kerstboom? #feyenoord #kindvall #kerstcadeau #voetbalposter #fyp",
-   "text_y": 0.1
+   "caption": "PSV, AZ, Utrecht, Twente... Welk moment van jouw club mist nog? Comment hem en misschien maken wij hem 👇 #eredivisie #voetbalposter #voetbal #fyp"
   },
   {
    "time": "21:00",
-   "id": "legends",
-   "cover": "room:van-basten",
-   "text": "Hang jij hier een van op? >>",
+   "id": "stadions2",
+   "cover": "room:m-verlegh",
+   "text_y": 0.1,
+   "text": "Staat jouw stadion ertussen? >>",
    "posters": [
-    "cruijff",
-    "kluivert-chelsea",
-    "kindvall",
-    "weghorst",
-    "robben"
+    "m-goffert",
+    "m-gelredome",
+    "m-kasteel",
+    "m-mac",
+    "m-bingoal",
+    "m-adelaar"
    ],
-   "caption": "Echte momenten, echte legends ⚽ #voetbalposter #retrofootball #voetbal #football #fyp",
-   "text_y": 0.1
+   "caption": "NEC, Vitesse, Sparta, PEC, ADO, Go Ahead en NAC 🏟️ Comment je club, de meest genoemde maken we als volgende! #stadion #eredivisie #voetbalposter #fyp"
   }
  ]
 }

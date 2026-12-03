@@ -136,7 +136,11 @@ def main(plan_path):
         else:
             cover = os.path.join(base, c) if c else None
             slides = [cover_slide(cover, post["text"], post["posters"][0], post.get("text_y", 0.5))]
-        slides += [poster_slide(s) for s in post["posters"]]
+        for n, slug in enumerate(post["posters"], 1):
+            sl = poster_slide(slug)
+            if post.get("numbered", True):  # number on each poster so people can vote in the comments
+                tiktok_text(sl, str(n), 0.1)
+            slides.append(sl)
         for i, s in enumerate(slides, 1):
             s.save(os.path.join(out, f"{i:02d}.jpg"), quality=92)
         with open(os.path.join(out, "caption.txt"), "w") as f:
