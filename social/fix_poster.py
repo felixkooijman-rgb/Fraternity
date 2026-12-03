@@ -26,7 +26,11 @@ def main(cover, slug, out, *corners):
     img = Image.open(cover).convert("RGB")
     quad = [tuple(float(v) for v in c.split(",")) for c in corners]
     # poster without the outer black frame of the framed render
-    poster = Image.open(os.path.join(ROOT, "output", slug + "-frameless", "preview.jpg")).convert("RGB")
+    # a file path, a website poster (social/shop-posters/<slug>.png) or a repo render
+    shop = os.path.join(ROOT, "social", "shop-posters", slug + ".png")
+    src_path = slug if os.path.exists(slug) else shop if os.path.exists(shop) else \
+        os.path.join(ROOT, "output", slug + "-frameless", "preview.jpg")
+    poster = Image.open(src_path).convert("RGB")
     w, h = poster.size
     src = [(0, 0), (w, 0), (w, h), (0, h)]
     warped = poster.transform(img.size, Image.PERSPECTIVE, coeffs(quad, src), Image.BICUBIC)

@@ -19,8 +19,8 @@
   {
    "time": "15:00",
    "id": "stadions",
-   "cover": "room:m-kuip",
-   "text_y": 0.1,
+   "cover": "covers/fixed/huiskamer-kuip.png",
+   "text_y": 0.92,
    "text": "Welk stadion hangt bij jou? >>",
    "posters": [
     "m-philips",
