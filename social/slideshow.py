@@ -70,7 +70,7 @@ def cover_slide(path, text, fallback_slug, ypos=0.5):
 
 ROOM = os.path.join(ROOT, "social", "mockup", "kamer.webp")
 # paper area inside the oak frame of kamer.webp (TL, TR, BR, BL), 1333x2000 px
-ROOM_QUAD = [(343, 628), (1028, 614), (993, 1619), (306, 1539)]
+ROOM_QUAD = [(339, 624), (1034, 610), (999, 1624), (301, 1543)]
 ROOM_CROP = 250  # top of the 4:5 crop (1333x1666) so all slides match the covers
 TINT = np.array([238, 232, 222]) / 255.0  # warm light on the paper
 SHOP = os.path.join(ROOT, "social", "shop-posters")
@@ -93,8 +93,6 @@ def poster_slide(slug):
     """Website poster pasted into the frame of the user's room photo."""
     room = Image.open(ROOM).convert("RGB")
     p = Image.open(flat_path(slug)).convert("RGB")
-    if p.width / p.height < 0.70:  # narrower poster: small white paper edge, no stretching
-        p = ImageOps.pad(p, (round(p.height * 0.70), p.height), color=(246, 245, 242))
     src = [(0, 0), (p.width, 0), (p.width, p.height), (0, p.height)]
     warped = p.transform(room.size, Image.PERSPECTIVE, _coeffs(ROOM_QUAD, src), Image.BICUBIC)
     mask = Image.new("L", room.size, 0)
