@@ -2,8 +2,8 @@
 
 Slide 1: retro football photo (e.g. from Pinterest) with white TikTok-style
 text + black outline in the middle, ending in ">>".
-Slides 2..n: Fraternity posters with a white margin in a light-oak frame,
-leaning against a sunny wall (social/mockup/room.png).
+Slides 2..n: the website posters pasted into the oak frame of the room photo
+(social/mockup/kamer.webp).
 
 Usage: python3 social/slideshow.py social/posts/<date>/plan.json
 plan.json: {"posts": [{"time": "16:00", "id": "kerst", "cover": "covers/x.jpg",
@@ -68,13 +68,20 @@ def cover_slide(path, text, fallback_slug, ypos=0.5):
     return img
 
 
-ROOM = os.path.join(ROOT, "social", "mockup", "room.png")
-# blank paper inside the light-oak frame of room.png (TL, TR, BR, BL), 896x1152 px
-ROOM_QUAD = [(234, 281), (655, 279), (665, 930), (224, 930)]
-MARGIN = 0.07  # white border around the poster, like the example
+ROOM = os.path.join(ROOT, "social", "mockup", "kamer.webp")
+# paper area inside the oak frame of kamer.webp (TL, TR, BR, BL), 1333x2000 px
+ROOM_QUAD = [(343, 628), (1028, 614), (993, 1619), (306, 1539)]
+ROOM_CROP = 250  # top of the 4:5 crop (1333x1666) so all slides match the covers
+TINT = np.array([238, 232, 222]) / 255.0  # warm light on the paper
+SHOP = os.path.join(ROOT, "social", "shop-posters")
 
 
-def frameless_path(slug):
+def flat_path(slug):
+    """Poster exactly as on the website (social/shop-posters/<slug>.png),
+    else the repo render."""
+    p = os.path.join(SHOP, slug + ".png")
+    if os.path.exists(p):
+        return p
     for v in (f"{slug}-frameless", slug):
         p = os.path.join(ROOT, "output", v, "preview.jpg")
         if os.path.exists(p):
@@ -83,30 +90,23 @@ def frameless_path(slug):
 
 
 def poster_slide(slug):
-    """Poster with a white margin in the oak frame, leaning against a sunny wall."""
+    """Website poster pasted into the frame of the user's room photo."""
     room = Image.open(ROOM).convert("RGB")
-    sc = W / room.width
-    room = room.resize((W, round(room.height * sc)), Image.LANCZOS)
-    quad = [(x * sc, y * sc) for x, y in ROOM_QUAD]
-    # paper: poster centred on white with a margin
-    p = Image.open(frameless_path(slug)).convert("RGB")
-    pw, ph = 1200, 1800
-    paper = Image.new("RGB", (pw, ph), (250, 249, 246))
-    inner = ImageOps.contain(p, (int(pw * (1 - 2 * MARGIN)), int(ph - pw * 2 * MARGIN)), Image.LANCZOS)
-    paper.paste(inner, ((pw - inner.width) // 2, (ph - inner.height) // 2))
-    src = [(0, 0), (pw, 0), (pw, ph), (0, ph)]
-    warped = paper.transform(room.size, Image.PERSPECTIVE, _coeffs(quad, src), Image.BICUBIC)
+    p = Image.open(flat_path(slug)).convert("RGB")
+    if p.width / p.height < 0.70:  # narrower poster: small white paper edge, no stretching
+        p = ImageOps.pad(p, (round(p.height * 0.70), p.height), color=(246, 245, 242))
+    src = [(0, 0), (p.width, 0), (p.width, p.height), (0, p.height)]
+    warped = p.transform(room.size, Image.PERSPECTIVE, _coeffs(ROOM_QUAD, src), Image.BICUBIC)
     mask = Image.new("L", room.size, 0)
-    ImageDraw.Draw(mask).polygon(quad, fill=255)
-    mask = mask.filter(ImageFilter.GaussianBlur(0.7))
-    # keep the window shadows + warm light: multiply by the blank paper's lighting
-    r = np.asarray(room, float)
-    m = np.asarray(mask) > 128
-    ref = np.percentile(r[m], 97, axis=0)
-    light = np.clip(r / ref, 0, 1.03)
-    lit = np.clip(np.asarray(warped, float) * light, 0, 255).astype("uint8")
-    room.paste(Image.fromarray(lit), (0, 0), mask)
-    return ImageOps.fit(room, (W, H), Image.LANCZOS, centering=(0.5, 0.4))
+    ImageDraw.Draw(mask).polygon(ROOM_QUAD, fill=255)
+    mask = mask.filter(ImageFilter.GaussianBlur(0.8))
+    warped = warped.filter(ImageFilter.GaussianBlur(0.6))  # match the photo's softness
+    w = np.asarray(warped, float) * TINT
+    xs = np.linspace(0.93, 1.0, room.width)[None, :, None]  # left side a bit darker
+    lit = Image.fromarray(np.clip(w * xs, 0, 255).astype("uint8"))
+    room.paste(lit, (0, 0), mask)
+    room = room.crop((0, ROOM_CROP, room.width, ROOM_CROP + room.width * 5 // 4))
+    return room.resize((W, H), Image.LANCZOS)
 
 
 def _coeffs(dst, src):
@@ -124,6 +124,9 @@ def main(plan_path):
     for post in plan["posts"]:
         out = os.path.join(base, f"{post['time'].replace(':', '')}-{post['id']}")
         os.makedirs(out, exist_ok=True)
+        for old in os.listdir(out):  # no stale slides from an earlier run
+            if old.endswith(".jpg"):
+                os.remove(os.path.join(out, old))
         c = post.get("cover") or ""
         if c.startswith("room:"):  # poster-in-room mockup as the cover photo
             cover = None
