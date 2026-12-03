@@ -34,9 +34,7 @@ def main(cover, slug, out, *corners):
     from PIL import ImageDraw
     ImageDraw.Draw(mask).polygon(quad, fill=255)
     mask = mask.filter(ImageFilter.GaussianBlur(0.8))
-    # keep a hint of the photo's lighting/grain
-    blended = Image.blend(warped, img, 0.08)
-    img.paste(blended, (0, 0), mask)
+    img.paste(warped, (0, 0), mask)
     img.save(out)
     print("wrote", out)
 

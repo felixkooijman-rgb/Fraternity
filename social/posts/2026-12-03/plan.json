@@ -1,9 +1,9 @@
 {
  "posts": [
   {
-   "time": "16:00",
+   "time": "14:00",
    "id": "sinterklaas",
-   "cover": "covers/1600.png",
+   "cover": "covers/fixed/1600.png",
    "text": "Nog geen cadeau voor pakjesavond? >>",
    "posters": [
     "2022-12-09-nederland-argentinie-weghorst",
@@ -13,12 +13,43 @@
     "2024-11-27-psv-shakhtar-tillman",
     "2010-07-02-nederland-brazilie-sneijder"
    ],
-   "caption": "Sinterklaas weet het al 🎁 Nog op tijd voor pakjesavond: fraternitysport.eu #sinterklaas #pakjesavond #voetbalposter #voetbal #fyp"
+   "caption": "Sinterklaas weet het al 🎁 Nog op tijd voor pakjesavond: fraternitysport.eu #sinterklaas #pakjesavond #voetbalposter #voetbal #fyp",
+   "text_y": 0.14
+  },
+  {
+   "time": "15:00",
+   "id": "oranje",
+   "cover": "covers/fixed/sneijder.png",
+   "text": "Oranje-momenten die je nooit vergeet >>",
+   "posters": [
+    "2010-07-02-nederland-brazilie-sneijder",
+    "1988-06-25-nederland-sovjet-unie-van-basten",
+    "1998-07-04-nederland-argentinie-bergkamp",
+    "2010-07-06-nederland-uruguay-van-bronckhorst",
+    "2014-06-13-spanje-nederland-van-persie",
+    "2022-12-09-nederland-argentinie-weghorst"
+   ],
+   "caption": "Welk moment mist er nog? 🇳🇱 #oranje #nederlandselftal #voetbalposter #voetbal #fyp",
+   "text_y": 0.16
+  },
+  {
+   "time": "16:00",
+   "id": "bekerstunts",
+   "cover": "covers/fixed/spakenburg.png",
+   "text": "Amateurs die de grote clubs pijn deden >>",
+   "posters": [
+    "2023-02-28-utrecht-spakenburg-van-der-linden",
+    "2023-12-21-hercules-ajax-grotenbreg",
+    "2026-10-27-excelsior31-ado-reimink",
+    "2025-04-21-az-go-ahead-eagles-deijl"
+   ],
+   "caption": "De mooiste bekerstunts op je muur 🏆 #knvbbeker #amateurvoetbal #spakenburg #voetbalposter #fyp",
+   "text_y": 0.9
   },
   {
    "time": "17:00",
    "id": "kamer",
-   "cover": "covers/1700.jpg",
+   "cover": "room:1972-05-31-ajax-inter-cruijff",
    "text": "Welke kies jij voor je kamer >>",
    "posters": [
     "1972-05-31-ajax-inter-cruijff",
@@ -27,27 +58,28 @@
     "1995-05-24-ajax-milan-kluivert",
     "2014-06-13-spanje-nederland-van-persie"
    ],
-   "caption": "1, 2, 3, 4 of 5? Laat het weten 👇 #voetbalposter #voetbal #retrofootball #football #fyp"
+   "caption": "1, 2, 3, 4 of 5? Laat het weten 👇 #voetbalposter #roominspo #retrofootball #voetbal #fyp",
+   "text_y": 0.1
   },
   {
    "time": "18:00",
-   "id": "oranje",
-   "cover": "covers/1800.jpg",
-   "text": "Oranje-momenten die je nooit vergeet >>",
+   "id": "opa",
+   "cover": "covers/fixed/weghorst-huiskamer.png",
+   "text": "Cadeau voor opa die alles nog weet >>",
    "posters": [
+    "2022-12-09-nederland-argentinie-weghorst",
+    "1970-05-06-feyenoord-celtic-kindvall",
+    "1972-05-31-ajax-inter-cruijff",
     "1988-06-25-nederland-sovjet-unie-van-basten",
-    "1998-07-04-nederland-argentinie-bergkamp",
-    "2010-07-02-nederland-brazilie-sneijder",
-    "2010-07-06-nederland-uruguay-van-bronckhorst",
-    "2014-06-13-spanje-nederland-van-persie",
-    "2022-12-09-nederland-argentinie-weghorst"
+    "1998-07-04-nederland-argentinie-bergkamp"
    ],
-   "caption": "Welk moment mist er nog? 🇳🇱 #oranje #nederlandselftal #voetbalposter #voetbal #fyp"
+   "caption": "Opa vertelt het verhaal, de poster hangt aan de muur 🎄 fraternitysport.eu #kerstcadeau #opa #voetbalposter #voetbal #fyp",
+   "text_y": 0.92
   },
   {
    "time": "19:00",
-   "id": "kerst2",
-   "cover": "covers/1900.png",
+   "id": "kerst",
+   "cover": "covers/fixed/1900.png",
    "text": "Voetbalposters voor kerst >>",
    "posters": [
     "2022-12-09-nederland-argentinie-weghorst",
@@ -57,34 +89,39 @@
     "2025-04-21-az-go-ahead-eagles-deijl",
     "2024-05-10-willem-ii-telstar-meerveld"
    ],
-   "caption": "Voor elke club een poster 🎁 fraternitysport.eu #kerstcadeau #voetbalposter #voetbal #football #fyp"
+   "caption": "Voor elke club een poster 🎁 fraternitysport.eu #kerstcadeau #voetbalposter #voetbal #football #fyp",
+   "text_y": 0.13
   },
   {
    "time": "20:00",
-   "id": "bekerstunts",
-   "cover": "covers/2000.jpg",
-   "text": "Amateurs die de grote clubs pijn deden >>",
+   "id": "feyenoord",
+   "cover": "covers/fixed/kindvall.png",
+   "text": "Voor de echte Feyenoorder onder de boom >>",
    "posters": [
-    "2023-02-28-utrecht-spakenburg-van-der-linden",
-    "2023-12-21-hercules-ajax-grotenbreg",
-    "2026-10-27-excelsior31-ado-reimink",
-    "2025-04-21-az-go-ahead-eagles-deijl"
+    "1970-05-06-feyenoord-celtic-kindvall",
+    "2002-05-08-feyenoord-dortmund-van-hooijdonk",
+    "2010-07-02-nederland-brazilie-sneijder",
+    "1988-06-25-nederland-sovjet-unie-van-basten",
+    "1998-07-04-nederland-argentinie-bergkamp"
    ],
-   "caption": "De mooiste bekerstunts op je muur 🏆 #knvbbeker #amateurvoetbal #voetbalposter #voetbal #fyp"
+   "caption": "117' in San Siro ❤️🤍 Wie krijgt deze onder de kerstboom? #feyenoord #kindvall #kerstcadeau #voetbalposter #fyp",
+   "text_y": 0.1
   },
   {
    "time": "21:00",
    "id": "legends",
-   "cover": "covers/2100.jpg",
+   "cover": "room:1988-06-25-nederland-sovjet-unie-van-basten",
    "text": "Hang jij hier een van op? >>",
    "posters": [
+    "1988-06-25-nederland-sovjet-unie-van-basten",
     "1972-05-31-ajax-inter-cruijff",
     "1995-05-24-ajax-milan-kluivert",
     "1970-05-06-feyenoord-celtic-kindvall",
     "2022-12-09-nederland-argentinie-weghorst",
     "2023-12-21-hercules-ajax-grotenbreg"
    ],
-   "caption": "Echte momenten, echte legends ⚽ #voetbalposter #retrofootball #voetbal #football #fyp"
+   "caption": "Echte momenten, echte legends ⚽ #voetbalposter #retrofootball #voetbal #football #fyp",
+   "text_y": 0.1
   }
  ]
 }
